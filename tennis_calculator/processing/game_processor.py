@@ -26,7 +26,7 @@ class GameProcessor:
                 if p0 >= self.max_points or p1 >= self.max_points:
                     return GameResult(p, p0, p1), points
 
-        return GameResult(None, p0, p1), points
+        return GameResult(None, p0, 1), points
 
 def process_game(points):
     return process_game.game_processor.process_game(points)

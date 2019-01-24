@@ -4,6 +4,7 @@ import sys
 from tennis_calculator.queries.game_query import get_player_name, query_games
 from tennis_calculator.queries.match_query import get_match_id, query_match
 from tennis_calculator.processing import match_processor
+from tennis_calculator.queries.point_query import query_points, get_player_name_for_points
 from tennis_calculator.results.results import NamedMatchResult
 
 
@@ -38,11 +39,14 @@ def process_queries(tournament_results):
 def process_query(line, results):
     player = get_player_name(line)
     match = get_match_id(line)
+    points_player = get_player_name_for_points(line)
 
     if player:
         print query_games(player, results)
     elif match:
         print query_match(match, results)
+    elif points_player:
+        print query_points(points_player, results)
     else:
         print "Unrecognised query: %s" % line
 
