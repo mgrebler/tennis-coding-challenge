@@ -11,11 +11,11 @@ Running the application using against the 'full_tournament.txt' file results in 
 
 Should result in 
 
-    `115 82`
+    `116 82`
 
 But does not. Instead it results in:
 
-    `115 81`
+    `116 81`
 
 
 Please diagnose and fix the bug properly.
